@@ -18,7 +18,7 @@
   "dependencies": {
     "devextreme": "26.2.3",
     "devextreme-react": "26.2.3",
-    "html-react-parser": "^5.2.6",
+    "html-react-parser": "^6.1.14",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "rehype-stringify": "^10.0.1",
